@@ -20,5 +20,12 @@ namespace struc
         {
             return string.Format("Salario y comision del empleado ({0},{1})", this.salarioBase, this.comison);
         }
+
+        public void CambiarSalario(Empleado emp, double incremento)
+        {
+            emp.salarioBase += incremento;
+
+            emp.comison += incremento;
+        }
     }
 }

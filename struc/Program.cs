@@ -13,6 +13,8 @@ namespace struc
 
             Empleado empleado1 = new Empleado(1200, 250);
 
+            empleado1.CambiarSalario(empleado1, 100);
+
             Console.WriteLine(empleado1);
         }
     }
